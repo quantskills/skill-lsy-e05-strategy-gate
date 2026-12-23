@@ -122,3 +122,9 @@ skill-strategy-gate/
 - 冻结案例集为合成样例，规模有限，未覆盖多类策略的真实回测
 
 > Community Project，仅供量化研究与教育示例，不构成投资建议。门禁判定结果为规则判断，非事实认定。
+
+## 许可与维护
+
+本版本整体按 [GPL-3.0-only](LICENSE) 分发。原有 MIT 代码的版权和许可声明见 [NOTICE.md](NOTICE.md)。第三方数据仍遵循来源方的使用条款。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+Cursor、Claude Code、Codex、Hermes 和 OpenClaw 共用根目录 [SKILL.md](SKILL.md)。请保留完整目录，按 [加载说明](agents/portable-loader.md) 从仓库根目录运行。

@@ -1,16 +1,23 @@
 ---
 name: strategy-gate
 description: 策略放行协议 agent（策略上线门禁）。对交易策略回测指标做三态判定（放行/拒绝/证据不足），检测 6 类硬伤（前视/不显著/忽略成本/过拟合/幸存者/数据泄漏），每条回到原证据。核心脚本 gate.py（纯函数零依赖）。
-license: MIT
+license: GPL-3.0-only
 metadata:
   organization: QuantSkills
   project_type: skill
   collection: strategy-gate
 quantSkills:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-lsy-e05-strategy-gate
+  repository_url: https://github.com/quantskills/skill-lsy-e05-strategy-gate
+  collection: strategy-evaluation
+  license: GPL-3.0-only
+  maintainer: pandaAI-homework
   project_type: skill
   category: strategy-evaluation
   tags: [quant, strategy, gate, backtest, risk, deployment]
-  platforms: [claude-code, codex, cursor]
+  platforms: [claude-code, codex, cursor, hermes, openclaw]
   status: community-project
   summary_zh: "策略放行协议：三态门禁检测 6 类硬伤，冻结基线验证检出率/漏报/误伤率，断点可标定。"
   summary_en: "Strategy release gate: 3-state check on 6 defect types with frozen baseline recall/miss/precision."

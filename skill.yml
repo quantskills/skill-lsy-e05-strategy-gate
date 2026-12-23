@@ -2,10 +2,11 @@
 metadata:
   organization: QuantSkills
   organization_url: https://github.com/quantskills
-  repository: skill-strategy-gate
+  repository: skill-lsy-e05-strategy-gate
+  repository_url: https://github.com/quantskills/skill-lsy-e05-strategy-gate
   project_type: skill
   collection: strategy-evaluation
-  license: MIT
+  license: GPL-3.0-only
   status: community-project
   maintainer: pandaAI-homework
 
@@ -37,6 +38,8 @@ runtimes:
   claude-code: { declaration: 开发产物/SKILL.md, invoke: cli }
   codex:       { declaration: SKILL.md, invoke: cli }
   cursor:      { declaration: SKILL.md, invoke: cli }
+  hermes:      { declaration: SKILL.md, invoke: cli }
+  openclaw:    { declaration: SKILL.md, invoke: cli }
 
 known_limitations:
   - 6 类硬伤覆盖 A 股最常见的前视/显著性/成本/过拟合/幸存者/泄漏，但不穷尽全部缺陷类型

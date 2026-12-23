@@ -1,16 +1,23 @@
 ---
 name: strategy-gate
 description: 策略放行协议 agent（策略上线门禁）。当用户给出一个交易策略的回测指标（信号时点/成交时点/t值/p值/超额/换手/成本/样本内外收益/回测池/缩放方式），或要求"策略上线前检查/策略硬伤检查/放行审核"时触发。用三态门禁（放行/拒绝/证据不足）检测 6 类硬伤并回到原证据，冻结基线验证检出率/漏报/误伤率。核心脚本 gate.py（纯函数零依赖）。
-license: MIT
+license: GPL-3.0-only
 metadata:
   organization: QuantSkills
   project_type: skill
   collection: strategy-gate
 quantSkills:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-lsy-e05-strategy-gate
+  repository_url: https://github.com/quantskills/skill-lsy-e05-strategy-gate
+  collection: strategy-evaluation
+  license: GPL-3.0-only
+  maintainer: pandaAI-homework
   project_type: skill
   category: strategy-evaluation
   tags: [quant, strategy, gate, backtest, risk, deployment]
-  platforms: [claude-code, codex, cursor]
+  platforms: [claude-code, codex, cursor, hermes, openclaw]
   status: community-project
   summary_zh: "策略放行协议：三态门禁检测 6 类硬伤，冻结基线验证检出率/漏报/误伤率，断点可标定。"
   summary_en: "Strategy release gate: 3-state check on 6 defect types with frozen baseline recall/miss/precision."
@@ -83,3 +90,7 @@ strategy = {
 ## 实战样例
 
 见 `开发产物/references/quality_evidence.md`：10 类缺陷（含边界）100% 检出、漏报 0%、4 个健康策略 0% 误伤、6 个修复版全部复检放行。断点敏感性见 `references/thresholds.md`，平台执行留痕见 `开发产物/平台执行步骤.md`。
+
+## 运行与维护
+
+本项目由 pandaAI-homework 维护，QuantSkills 发布维护者为 abgyjaguo。五种运行环境均从本文件读取任务边界与使用方法。请保留开发产物和生产产物目录，按 [加载说明](agents/portable-loader.md) 操作。数据来源、运行参数与限制见 [项目清单](skill.yml)。仅供研究与教育，使用前需核对数据权限与适用假设，注意样本偏差和模型风险，不构成投资建议。
